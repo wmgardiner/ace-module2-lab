@@ -7,3 +7,7 @@
 ## Guardrail Severity Gates
 - **CRITICAL / HIGH:** Blocks deployment and opens an automated CodeMender fix PR.
 - **MEDIUM / LOW:** Logged in triage report for follow-up without blocking release.
+
+## WIF Verification Steps
+1. Trigger `.github/workflows/wif-auth-test.yml` via workflow_dispatch.
+2. Confirm the OIDC token exchange succeeds against your GCP Workload Identity Pool.
